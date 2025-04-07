@@ -5,6 +5,7 @@ import {
   View
 } from 'react-native';
 import MainStack from './src/navigation/MainStack';
+import { COLORS } from './src/common';
 
 
 function App(): React.JSX.Element {
@@ -18,8 +19,8 @@ function App(): React.JSX.Element {
 const styles = StyleSheet.create({
   sectionContainer: {
     flex:1,
-    backgroundColor: '#263D94',
-    paddingTop: Platform.OS === 'ios' ? '13%' : '5%',
+    backgroundColor: COLORS.white,
+    paddingTop: Platform.OS === 'ios' ? '10%' : '5%',
   },
 });
 

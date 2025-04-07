@@ -8,7 +8,7 @@ import AntDesign from 'react-native-vector-icons/AntDesign';
 import Ionicons from 'react-native-vector-icons/Ionicons';
 import Entypo from 'react-native-vector-icons/Entypo';
 import MaterialCommunityIcons from 'react-native-vector-icons/MaterialCommunityIcons';
-import { ICONS, IconsTransform, IconType, normalizeFontSize } from '../../common';
+import { ICONS, IconType, normalizeFontSize } from '../../common';
 
 interface IconConfig {
   [key: string]: React.ComponentType<any>;
@@ -32,7 +32,7 @@ interface AppIconProps {
   style?: TextStyle | TextStyle[] | undefined;
   disabled?: boolean;
   onPress?: () => void;
-  iconWrapperStyle?: ViewStyle;
+  iconWrapperStyle?: ViewStyle|ViewStyle[] ;
 }
 
 const AppIcon: React.FC<AppIconProps> = ({
@@ -61,7 +61,7 @@ const AppIcon: React.FC<AppIconProps> = ({
         name={name}
         size={normalizeFontSize(size)}
         color={color}
-        style={[IconsTransform, style]}
+        style={style}
       />
     </TouchableOpacity>
   );
