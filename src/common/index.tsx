@@ -1,20 +1,25 @@
-import { Dimensions, I18nManager ,PixelRatio} from "react-native";
+import { Dimensions, I18nManager ,PixelRatio} from 'react-native';
 
 
 export const COLORS = {
+    axaBlue: '#00008F',
+    interactiveBlue: '#1F1F9C',
     black: '#000000',
     white: '#ffffff',
     Mercury: '#E1E1E1',
     Silver: '#CCCCCC',
     Scorpion: '#575757',
     Bombay: '#B0B4B7',
-    error: '#E07178',
+    error: '#E74C3C',
     Sapphire: '#2A3B52',
     Emerald: '#2ECC71',
     Orange: '#E67E22',
-    Red: '#E74C3C',
     primary: '#263D94',
     secondry: '#4E8FF6',
+    text343C3D: '#343C3D',
+    gray600: 'rgba(117, 117, 117, 1)',
+    textPrimary: '#1E1E22',
+    border: '#AEB0BD',
   };
   export type IconType =
     | 'Ionicons'
@@ -30,12 +35,10 @@ export const COLORS = {
   export const Transform = {
     transform: [{scaleX: I18nManager.isRTL ? -1 : 1}],
   };
-  export const IconsTransform = {
-    transform: [{scaleX: !I18nManager.isRTL ? -1 : 1}],
-  };
+
   export const IMAGES_URL  = {
     emptyImage: 'https://cdn.pixabay.com/photo/2017/11/10/04/47/image-2935360_1280.png',
-  }
+  };
   export const ICONS = {
     Ionicons: {
       bag: 'bag-outline',
@@ -47,6 +50,7 @@ export const COLORS = {
       briefcase: 'briefcase-outline',
       calendarOutline: 'calendar-outline',
       checkbox: 'checkbox',
+      checkboxOutline: 'checkbox-outline',
       square_outline: 'square-outline',
       searchOutline: 'search-outline',
       calendar: 'calendar-clear-outline',
@@ -61,6 +65,7 @@ export const COLORS = {
     AntDesign: {
       chevronLeft: 'left',
       chevronRight: 'right',
+      chevronBottom: 'down',
       plus: 'plus',
       checkcircle: 'checkcircle',
       closecircle: 'closecircle',

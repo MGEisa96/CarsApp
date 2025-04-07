@@ -2,6 +2,7 @@ import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import * as React from 'react';
 import { Tabs } from '../BottomTab';
+import KnowYourNumbersScreen from '../../screens/KnowYourNumbersScreen';
 
 export type StateType = {
   intro: {
@@ -21,6 +22,7 @@ const MainStack = () => {
 
     <Stack.Navigator screenOptions={{headerShown: false}}>
       <Stack.Screen name={'TABS_STACK'} component={Tabs} />
+      <Stack.Screen name={'KNOW_YOUR_NUMBERS'} component={KnowYourNumbersScreen} />
     </Stack.Navigator>
 
     </NavigationContainer>
