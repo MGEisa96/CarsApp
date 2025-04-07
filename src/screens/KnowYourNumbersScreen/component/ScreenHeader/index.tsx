@@ -22,6 +22,7 @@ const ScreenHeader = ({screenName,withClose}:ScreenHeaderProps) => {
          color={COLORS.black}
          size={20}
          onPress={handlePressBack}
+         iconWrapperStyle={styles.iconStyle}
          />
          <AppText style={styles?.titleStyle}>
             {screenName}
@@ -62,6 +63,10 @@ const styles = StyleSheet.create({
       width: horizontalScale(40),
       height: verticalScale(40),
       borderRadius: 50,
-
+      zIndex: 999,
+    },
+    iconStyle: {
+      zIndex: 999,
+      padding: normalizeFontSize(5),
     },
 });
