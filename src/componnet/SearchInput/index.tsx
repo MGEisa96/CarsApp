@@ -3,20 +3,24 @@ import React from 'react';
 import AppIcon from '../AppIcon';
 import { COLORS, horizontalScale, ICONS, normalizeFontSize, WIDTH } from '../../common';
 
-const SearchInput = () => {
+interface SearchInputProps {
+  value: string;
+  onChangeText: (text: string) => void;
+  placeholder?: string;
+}
+
+const SearchInput = ({ value, onChangeText, placeholder = 'Search cars...' }: SearchInputProps) => {
   return (
     <View style={styles.container}>
         <View style={styles.inputContainer}>
-        <AppIcon name={ICONS.Ionicons.searchOutline} type={'Ionicons'} color={COLORS.white}/>
-      <TextInput style={styles.inputStyle} placeholder="Search" placeholderTextColor={COLORS.white}/>
-        </View>
-        <View style={styles.iconStyle}>
-        <AppIcon
-            name={ICONS.FontAwesome6.sliders}
-             type={'FontAwesome6'}
-              color={COLORS.white}
-              size={20}
-              />
+        <AppIcon name={ICONS.Ionicons.searchOutline} type={'Ionicons'} color={COLORS.textSecondary}/>
+      <TextInput 
+        style={styles.inputStyle} 
+        placeholder={placeholder} 
+        placeholderTextColor={COLORS.textSecondary}
+        value={value}
+        onChangeText={onChangeText}
+      />
         </View>
     </View>
   );
@@ -26,36 +30,34 @@ export default SearchInput;
 
 const styles = StyleSheet.create({
     container: {
-        marginTop: '4%',
+        marginVertical: horizontalScale(12),
         width: WIDTH,
-        paddingHorizontal: WIDTH * 0.1,
+        paddingHorizontal: horizontalScale(16),
         flexDirection: 'row',
         alignItems: 'center',
         justifyContent: 'center',
-        gap: 8,
     },
     inputContainer: {
-        width: '92%',
-        height: horizontalScale(45),
+        width: '100%',
+        height: horizontalScale(48),
         flexDirection: 'row',
         borderRadius: 12,
         borderWidth: 1,
-        borderColor: COLORS.secondry,
-        paddingHorizontal: normalizeFontSize(16),
+        borderColor: COLORS.border,
+        paddingHorizontal: horizontalScale(14),
+        alignItems: 'center',
+        gap: 8,
+        backgroundColor: COLORS.white,
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.08,
+        shadowRadius: 4,
+        elevation: 2,
     },
     inputStyle: {
-        width: '100%',
+        flex: 1,
         height: '100%',
-        paddingHorizontal: 10,
-        textAlign: 'left',
-        color: COLORS.white,
-    },
-    iconStyle: {
-        width: horizontalScale(40),
-        height: horizontalScale(40),
-        borderRadius: 12,
-        backgroundColor: COLORS.secondry,
-        justifyContent: 'center',
-        alignItems: 'center',
+        fontSize: normalizeFontSize(14),
+        color: COLORS.textPrimary,
     },
 });

@@ -1,28 +1,12 @@
-import { StyleSheet, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 import React from 'react';
-import { COLORS, HEIGHT, ICONS, WIDTH } from '../../common';
-import AppIcon from '../AppIcon';
-import { useNavigation } from '@react-navigation/native';
+import { COLORS, horizontalScale, normalizeFontSize, WIDTH } from '../../common';
 
-const Header = () => {
-  const navigation= useNavigation()
-  const handlePressNotification =()=>{
-    navigation.navigate('KNOW_YOUR_NUMBERS')
-  }
+const Header = ({ title = 'Discover Cars' }: { title?: string }) => {
   return (
-    <View style={styles.containerStyle}>
-      <AppIcon
-      name={ICONS.FontAwesome.notifications}
-       type="Ionicons"
-       color={COLORS.white}
-       size={28}
-       onPress={handlePressNotification}
-       />
-       <AppIcon name={ICONS.FontAwesome.user_circle}
-       type="FontAwesome"
-        color={COLORS.white}
-        size={28}
-      />
+    <View style={styles.container}>
+      <Text style={styles.title}>{title}</Text>
+      <Text style={styles.subtitle}>Premium automotive marketplace</Text>
     </View>
   );
 };
@@ -30,13 +14,23 @@ const Header = () => {
 export default Header;
 
 const styles = StyleSheet.create({
-    containerStyle: {
-        width: WIDTH,
-        height: HEIGHT * 0.05,
-        flexDirection: 'row',
-        alignItems: 'center',
-        justifyContent: 'space-between',
-        paddingHorizontal: '10%',
-
-    },
+  container: {
+    width: WIDTH,
+    paddingHorizontal: horizontalScale(16),
+    paddingVertical: horizontalScale(16),
+    backgroundColor: COLORS.white,
+    borderBottomWidth: 1,
+    borderBottomColor: COLORS.background,
+  },
+  title: {
+    fontSize: normalizeFontSize(28),
+    fontWeight: '800',
+    color: COLORS.textPrimary,
+    marginBottom: horizontalScale(4),
+  },
+  subtitle: {
+    fontSize: normalizeFontSize(13),
+    color: COLORS.textSecondary,
+    fontWeight: '400',
+  },
 });

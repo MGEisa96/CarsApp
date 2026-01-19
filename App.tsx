@@ -1,6 +1,5 @@
 import React from 'react';
 import {
-  Platform,
   StyleSheet,
   View
 } from 'react-native';
@@ -19,8 +18,7 @@ function App(): React.JSX.Element {
 const styles = StyleSheet.create({
   sectionContainer: {
     flex:1,
-    backgroundColor: COLORS.white,
-    paddingTop: Platform.OS === 'ios' ? '10%' : '5%',
+    backgroundColor: COLORS.background,
   },
 });
 

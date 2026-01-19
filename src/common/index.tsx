@@ -14,12 +14,17 @@ export const COLORS = {
     Sapphire: '#2A3B52',
     Emerald: '#2ECC71',
     Orange: '#E67E22',
-    primary: '#263D94',
+    primary: '#1E3A8A',
+    secondary: '#2563EB',
+    accent: '#F59E0B',
+    background: '#F3F4F6',
+    textPrimary: '#111827',
+    textSecondary: '#6B7280',
+    border: '#D1D5DB',
+    // Legacy colors for backwards compatibility
     secondry: '#4E8FF6',
     text343C3D: '#343C3D',
     gray600: 'rgba(117, 117, 117, 1)',
-    textPrimary: '#1E1E22',
-    border: '#AEB0BD',
   };
   export type IconType =
     | 'Ionicons'

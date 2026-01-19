@@ -1,0 +1,140 @@
+[
+  {
+    "id": 1,
+    "name": "BMW X5",
+    "brand": "BMW",
+    "modelYear": "2023",
+    "price": "$85,500",
+    "priceNumber": 85500,
+    "colors": ["#000000", "#FFFFFF", "#1F4E78"],
+    "images": [
+      "https://images.unsplash.com/photo-1552519507-da3effff991c?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800&h=600&fit=crop"
+    ],
+    "specs": {
+      "engine": "3.0L Twin-Turbo",
+      "horsepower": "335 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 8-Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "645L"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Tesla Model 3",
+    "brand": "Tesla",
+    "modelYear": "2024",
+    "price": "$52,990",
+    "priceNumber": 52990,
+    "colors": ["#FFFFFF", "#000000", "#2E3440"],
+    "images": [
+      "https://images.unsplash.com/photo-1560958089-b8a46dd52915?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1567818735868-e71b99932e29?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1549399542-7e3f8b83ad38?w=800&h=600&fit=crop"
+    ],
+    "specs": {
+      "engine": "Electric Motor",
+      "horsepower": "283 HP",
+      "fuelType": "Electric",
+      "transmission": "Single Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "425L"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Mercedes C-Class",
+    "brand": "Mercedes-Benz",
+    "modelYear": "2023",
+    "price": "$48,750",
+    "priceNumber": 48750,
+    "colors": ["#FFFFFF", "#C0C0C0", "#000000"],
+    "images": [
+      "https://images.unsplash.com/photo-1622580473446-41ffb85b317c?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1605559424843-9e4c3feb3a81?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=800&h=600&fit=crop"
+    ],
+    "specs": {
+      "engine": "2.0L Turbo",
+      "horsepower": "255 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 9-Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "455L"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Audi A4",
+    "brand": "Audi",
+    "modelYear": "2023",
+    "price": "$45,500",
+    "priceNumber": 45500,
+    "colors": ["#000000", "#FFFFFF", "#8B0000"],
+    "images": [
+      "https://images.unsplash.com/photo-1606611013016-969c19d4ac41?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1609708536965-71289c374ff8?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1552519507-da3effff991c?w=800&h=600&fit=crop"
+    ],
+    "specs": {
+      "engine": "2.0L TFSI",
+      "horsepower": "201 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 7-Speed",
+      "mileage": "0 KM",
+      "seats": 5,
+      "trunk": "435L"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Porsche 911",
+    "brand": "Porsche",
+    "modelYear": "2023",
+    "price": "$102,300",
+    "priceNumber": 102300,
+    "colors": ["#FFD700", "#000000", "#FFFFFF"],
+    "images": [
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1567818735868-e71b99932e29?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1553799268-d75694cb0dbb?w=800&h=600&fit=crop"
+    ],
+    "specs": {
+      "engine": "3.0L Twin-Turbo",
+      "horsepower": "379 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 8-Speed",
+      "mileage": "0 KM",
+      "seats": 4,
+      "trunk": "132L"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Ford Mustang",
+    "brand": "Ford",
+    "modelYear": "2023",
+    "price": "$42,995",
+    "priceNumber": 42995,
+    "colors": ["#FF0000", "#000000", "#FFFFFF"],
+    "images": [
+      "https://images.unsplash.com/photo-1552519507-da3effff991c?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1550355291-bbee04a92027?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1554744512-d2c44d37c404?w=800&h=600&fit=crop"
+    ],
+    "specs": {
+      "engine": "5.0L V8",
+      "horsepower": "480 HP",
+      "fuelType": "Petrol",
+      "transmission": "Automatic 10-Speed",
+      "mileage": "0 KM",
+      "seats": 4,
+      "trunk": "408L"
+    }
+  }
+]
