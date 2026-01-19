@@ -62,7 +62,7 @@ const HomeScreen = () => {
   );
 
   return (
-    <SafeAreaView style={styles.container}>
+    <>
       <Header title="Discover Cars" />
       <SearchInput
         value={searchQuery}
@@ -79,7 +79,7 @@ const HomeScreen = () => {
         scrollEventThrottle={16}
         ListEmptyComponent={renderEmptyState}
       />
-    </SafeAreaView>
+    </>
   );
 };
 

@@ -21,6 +21,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: horizontalScale(16),
     paddingVertical: verticalScale(24),
     backgroundColor: COLORS.primary,
+    paddingTop: '14%',
   },
   content: {
     paddingTop: verticalScale(8),

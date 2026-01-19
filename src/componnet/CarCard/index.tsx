@@ -1,5 +1,5 @@
 import { ActivityIndicator, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import FastImage from '@d11/react-native-fast-image';
 import { COLORS, horizontalScale, normalizeFontSize, verticalScale } from '../../common';
 
@@ -20,6 +20,12 @@ interface CarCardProps {
 const CarCard = ({ car, onPress }: CarCardProps) => {
   const [isLoading, setIsLoading] = useState(true);
   const [hasError, setHasError] = useState(false);
+console.log('isLoading --->',{isLoading ,stillLoading: isLoading && !hasError},car.name,hasError);
+
+  useEffect(() => {
+    setIsLoading(true);
+    setHasError(false);
+  }, [car.id, car.images]);
 
   return (
     <TouchableOpacity
@@ -27,29 +33,23 @@ const CarCard = ({ car, onPress }: CarCardProps) => {
       activeOpacity={0.7}
       onPress={onPress}
     >
-      {/* Image Container */}
       <View style={styles.imageContainer}>
         <FastImage
           source={{ uri: car.images[0] }}
           style={styles.image}
           resizeMode={FastImage.resizeMode.cover}
           fallback
-          onLoadStart={() => {
-            setIsLoading(true);
-            setHasError(false);
-          }}
-          onLoad={() => {
-            console.log(`✅ Image loaded for: ${car.name}`);
+          onLoadEnd={() => {
             setIsLoading(false);
+            console.log('isLoading --onLoadEnd->',isLoading,car.name);
           }}
           onError={() => {
             console.log(`❌ Image failed for: ${car.name}`);
             setIsLoading(false);
             setHasError(true);
+            console.log('isLoading --onError->',isLoading,car.name);
           }}
         />
-        
-        {/* Loading Overlay */}
         {isLoading && !hasError && (
           <View style={styles.overlayContainer}>
             <ActivityIndicator
@@ -58,30 +58,23 @@ const CarCard = ({ car, onPress }: CarCardProps) => {
             />
           </View>
         )}
-        
-        {/* Error Overlay */}
         {hasError && (
           <View style={styles.errorOverlay}>
             <Text style={styles.errorText}>📷</Text>
             <Text style={styles.errorSubtext}>Image unavailable</Text>
           </View>
         )}
-        
-        {/* Year Badge */}
         <View style={styles.yearBadge}>
           <Text style={styles.yearText}>{car.modelYear}</Text>
         </View>
       </View>
 
-      {/* Card Content */}
       <View style={styles.content}>
-        {/* Brand & Name */}
         <View style={styles.header}>
           <Text style={styles.brand} numberOfLines={1}>{car.brand}</Text>
           <Text style={styles.name} numberOfLines={2}>{car.name}</Text>
         </View>
 
-        {/* Price Section */}
         <View style={styles.footer}>
           <View style={styles.priceContainer}>
             <Text style={styles.priceLabel}>Price</Text>

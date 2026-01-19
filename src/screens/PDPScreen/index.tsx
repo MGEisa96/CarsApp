@@ -62,14 +62,14 @@ const PDPScreen = () => {
 
   if (!car) {
     return (
-      <SafeAreaView style={styles.container}>
+      <View style={styles.container}>
         <Text style={styles.errorText}>Car details not found</Text>
-      </SafeAreaView>
+      </View>
     );
   }
 
   return (
-    <SafeAreaView style={styles.container}>
+    <View style={styles.container}>
       {/* Back Button */}
       <TouchableOpacity
         style={styles.backButton}
@@ -156,7 +156,7 @@ const PDPScreen = () => {
       >
         <Text style={styles.reserveText}>Pay / Reserve Now</Text>
       </TouchableOpacity>
-    </SafeAreaView>
+    </View>
   );
 };
 
@@ -171,6 +171,7 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   backButton: {
+    paddingTop: '14%',
     paddingHorizontal: horizontalScale(16),
     paddingVertical: verticalScale(12),
     backgroundColor: COLORS.white,

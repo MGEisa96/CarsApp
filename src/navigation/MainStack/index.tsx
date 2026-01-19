@@ -1,8 +1,6 @@
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import * as React from 'react';
-import { Tabs } from '../BottomTab';
-import KnowYourNumbersScreen from '../../screens/KnowYourNumbersScreen';
 import HomeScreen from '../../screens/HomeScreen';
 import PDPScreen from '../../screens/PDPScreen';
 
