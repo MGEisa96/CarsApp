@@ -1,6 +1,5 @@
 import {
   Alert,
-  SafeAreaView,
   ScrollView,
   StyleSheet,
   Text,
@@ -9,11 +8,10 @@ import {
 } from 'react-native';
 import React, { useState } from 'react';
 import { useRoute, useNavigation } from '@react-navigation/native';
-import { COLORS, horizontalScale, normalizeFontSize, verticalScale, WIDTH } from '../../common';
+import { COLORS, horizontalScale, normalizeFontSize, verticalScale } from '../../common';
 import ImageCarousel from '../../componnet/ImageCarousel';
 import ColorSelector from '../../componnet/ColorSelector';
 import SpecItem from '../../componnet/SpecItem';
-import AppIcon from '../../componnet/AppIcon';
 
 interface CarSpec {
   engine: string;
