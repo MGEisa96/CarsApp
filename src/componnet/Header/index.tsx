@@ -1,12 +1,14 @@
 import { StyleSheet, Text, View } from 'react-native';
 import React from 'react';
-import { COLORS, horizontalScale, normalizeFontSize, WIDTH } from '../../common';
+import { COLORS, horizontalScale, normalizeFontSize, verticalScale, WIDTH } from '../../common';
 
 const Header = ({ title = 'Discover Cars' }: { title?: string }) => {
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>{title}</Text>
-      <Text style={styles.subtitle}>Premium automotive marketplace</Text>
+      <View style={styles.content}>
+        <Text style={styles.title}>{title}</Text>
+        <Text style={styles.subtitle}>Premium automotive marketplace</Text>
+      </View>
     </View>
   );
 };
@@ -17,20 +19,23 @@ const styles = StyleSheet.create({
   container: {
     width: WIDTH,
     paddingHorizontal: horizontalScale(16),
-    paddingVertical: horizontalScale(16),
-    backgroundColor: COLORS.white,
-    borderBottomWidth: 1,
-    borderBottomColor: COLORS.background,
+    paddingVertical: verticalScale(24),
+    backgroundColor: COLORS.primary,
+  },
+  content: {
+    paddingTop: verticalScale(8),
   },
   title: {
-    fontSize: normalizeFontSize(28),
+    fontSize: normalizeFontSize(32),
     fontWeight: '800',
-    color: COLORS.textPrimary,
-    marginBottom: horizontalScale(4),
+    color: COLORS.white,
+    marginBottom: verticalScale(8),
+    letterSpacing: -0.5,
   },
   subtitle: {
-    fontSize: normalizeFontSize(13),
-    color: COLORS.textSecondary,
-    fontWeight: '400',
+    fontSize: normalizeFontSize(14),
+    color: 'rgba(255, 255, 255, 0.9)',
+    fontWeight: '500',
+    letterSpacing: 0.3,
   },
 });

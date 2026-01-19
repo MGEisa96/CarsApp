@@ -1,5 +1,6 @@
-import { ActivityIndicator, FlatList, Image, StyleSheet, Text, View, ViewStyle } from 'react-native';
+import { ActivityIndicator, FlatList, StyleSheet, Text, View, ViewStyle } from 'react-native';
 import React, { useState } from 'react';
+import FastImage from '@d11/react-native-fast-image';
 import { COLORS, HEIGHT, WIDTH, normalizeFontSize } from '../../common';
 
 interface ImageCarouselProps {
@@ -28,10 +29,11 @@ const ImageCarousel = ({ images }: ImageCarouselProps) => {
         data={images}
         renderItem={({ item, index }) => (
           <View style={styles.imageWrapper}>
-            <Image
+            <FastImage
               source={{ uri: item }}
               style={styles.image}
-              resizeMode="cover"
+              resizeMode={FastImage.resizeMode.cover}
+              fallback
               onLoadStart={() => setLoadingIndex(index)}
               onLoad={() => setLoadingIndex(null)}
               onError={() => handleImageError(index)}

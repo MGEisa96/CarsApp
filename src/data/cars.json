@@ -8,9 +8,9 @@
     "priceNumber": 85500,
     "colors": ["#000000", "#FFFFFF", "#1F4E78"],
     "images": [
-      "https://images.unsplash.com/photo-1552519507-da3effff991c?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800&h=600&fit=crop"
+      "https://images.unsplash.com/photo-1652453456487-f5be1b89a38b?q=80&w=1064&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1615908397724-6dc711db34a7?q=80&w=2232&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1637913071927-7969c41ac85c?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
     ],
     "specs": {
       "engine": "3.0L Twin-Turbo",
@@ -31,9 +31,9 @@
     "priceNumber": 52990,
     "colors": ["#FFFFFF", "#000000", "#2E3440"],
     "images": [
-      "https://images.unsplash.com/photo-1560958089-b8a46dd52915?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1567818735868-e71b99932e29?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1549399542-7e3f8b83ad38?w=800&h=600&fit=crop"
+      "https://images.unsplash.com/photo-1610470832703-95d40c3fad55?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1553260188-75a8d6205b6c?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1667677506621-3f5492c0d773?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
     ],
     "specs": {
       "engine": "Electric Motor",
@@ -54,9 +54,8 @@
     "priceNumber": 48750,
     "colors": ["#FFFFFF", "#C0C0C0", "#000000"],
     "images": [
-      "https://images.unsplash.com/photo-1622580473446-41ffb85b317c?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1605559424843-9e4c3feb3a81?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=800&h=600&fit=crop"
+      "https://images.unsplash.com/photo-1601320086349-64720d50c1d8?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1634205917823-b0e09325d2cd?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
     ],
     "specs": {
       "engine": "2.0L Turbo",
@@ -77,9 +76,8 @@
     "priceNumber": 45500,
     "colors": ["#000000", "#FFFFFF", "#8B0000"],
     "images": [
-      "https://images.unsplash.com/photo-1606611013016-969c19d4ac41?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1609708536965-71289c374ff8?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1552519507-da3effff991c?w=800&h=600&fit=crop"
+      "https://images.unsplash.com/photo-1629098051931-2b6f3e7933d7?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      
     ],
     "specs": {
       "engine": "2.0L TFSI",
@@ -100,9 +98,7 @@
     "priceNumber": 102300,
     "colors": ["#FFD700", "#000000", "#FFFFFF"],
     "images": [
-      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1567818735868-e71b99932e29?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1553799268-d75694cb0dbb?w=800&h=600&fit=crop"
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     ],
     "specs": {
       "engine": "3.0L Twin-Turbo",
@@ -123,9 +119,9 @@
     "priceNumber": 42995,
     "colors": ["#FF0000", "#000000", "#FFFFFF"],
     "images": [
-      "https://images.unsplash.com/photo-1552519507-da3effff991c?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1550355291-bbee04a92027?w=800&h=600&fit=crop",
-      "https://images.unsplash.com/photo-1554744512-d2c44d37c404?w=800&h=600&fit=crop"
+      "https://images.unsplash.com/photo-1550355291-bbee04a92027?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1550355291-bbee04a92027?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1553882900-980246013797?w=800&h=600&fit=crop&q=80"
     ],
     "specs": {
       "engine": "5.0L V8",

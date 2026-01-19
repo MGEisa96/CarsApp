@@ -1,6 +1,6 @@
-import { FlatList, SafeAreaView, StyleSheet, View } from 'react-native';
+import { FlatList, SafeAreaView, StyleSheet, Text, View } from 'react-native';
 import React, { useState, useMemo } from 'react';
-import { COLORS } from '../../common';
+import { COLORS, normalizeFontSize, verticalScale, horizontalScale } from '../../common';
 import Header from '../../componnet/Header';
 import SearchInput from '../../componnet/SearchInput';
 import CarCard from '../../componnet/CarCard';
@@ -53,16 +53,22 @@ const HomeScreen = () => {
     <CarCard car={item} onPress={() => handleCarPress(item)} />
   );
 
+  const renderEmptyState = () => (
+    <View style={styles.emptyContainer}>
+      <Text style={styles.emptyIcon}>🔍</Text>
+      <Text style={styles.emptyTitle}>No cars found</Text>
+      <Text style={styles.emptySubtitle}>Try adjusting your search criteria</Text>
+    </View>
+  );
+
   return (
     <SafeAreaView style={styles.container}>
-      <View style={styles.headerSection}>
-        <Header title="Discover Cars" />
-        <SearchInput
-          value={searchQuery}
-          onChangeText={setSearchQuery}
-          placeholder="Search by name, brand, or year..."
-        />
-      </View>
+      <Header title="Discover Cars" />
+      <SearchInput
+        value={searchQuery}
+        onChangeText={setSearchQuery}
+        placeholder="Search by name, brand, or year..."
+      />
 
       <FlatList
         data={filteredCars}
@@ -70,6 +76,8 @@ const HomeScreen = () => {
         keyExtractor={item => item.id.toString()}
         contentContainerStyle={styles.listContent}
         showsVerticalScrollIndicator={false}
+        scrollEventThrottle={16}
+        ListEmptyComponent={renderEmptyState}
       />
     </SafeAreaView>
   );
@@ -82,10 +90,30 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: COLORS.background,
   },
-  headerSection: {
-    backgroundColor: COLORS.white,
-  },
   listContent: {
-    paddingVertical: 8,
+    paddingVertical: verticalScale(8),
+    paddingBottom: verticalScale(20),
+  },
+  emptyContainer: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    paddingHorizontal: horizontalScale(16),
+    minHeight: 400,
+  },
+  emptyIcon: {
+    fontSize: normalizeFontSize(64),
+    marginBottom: verticalScale(16),
+  },
+  emptyTitle: {
+    fontSize: normalizeFontSize(18),
+    fontWeight: '700',
+    color: COLORS.textPrimary,
+    marginBottom: verticalScale(8),
+  },
+  emptySubtitle: {
+    fontSize: normalizeFontSize(14),
+    color: COLORS.textSecondary,
+    textAlign: 'center',
   },
 });
